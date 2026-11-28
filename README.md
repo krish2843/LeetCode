@@ -110,6 +110,7 @@
 | [2652-sum-multiples](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/2652-sum-multiples/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
+| [3622-check-divisibility-by-digit-sum-and-product](https://github.com/krish2843/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/3871-count-commas-in-range-ii/) | Medium |
 | [3895-count-digit-appearances](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/3895-count-digit-appearances/) | Medium |
