@@ -1,20 +1,18 @@
 class Solution {
     public int[] countBits(int n) {
-        int [] ans =new int[n+1]; 
-        int k =1;
-        ans[0]=0;
-        for(int i =1;i<=n;i++){
-            int count=0;
-            int temp =i;
-            while(temp>0){
-                if((temp&1)!=0){
-                    count++;
-                }
-                temp=temp>>1;
+      int [] ans= new int[n+1];
+      ans[0]=0; 
+      for(int i =1;i<=n;i++){
+        int num=i;
+        int count =0;
+        while(num!=0){
+            if((num&1)==1){
+                count++;
             }
-            ans[k]=count;
-            k++;
+            num=num>>1;
         }
-        return ans;
+        ans[i]=count;
+      }
+            return ans;
     }
 }
