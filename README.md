@@ -70,6 +70,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/krish2843/LeetCode/tree/main/Java/Hard/0004-median-of-two-sorted-arrays/) | Hard |
 | [0033-search-in-rotated-sorted-array](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0069-sqrtx](https://github.com/krish2843/LeetCode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/0074-search-a-2d-matrix/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -85,6 +86,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/0013-roman-to-integer/) | Easy |
+| [0069-sqrtx](https://github.com/krish2843/LeetCode/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/krish2843/LeetCode/tree/main/C/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0231-power-of-two](https://github.com/krish2843/LeetCode/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/0292-nim-game/) | Easy |
@@ -439,4 +441,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/krish2843/LeetCode/tree/master/0141-linked-list-cycle) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/krish2843/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
