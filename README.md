@@ -115,6 +115,7 @@
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/krish2843/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/3871-count-commas-in-range-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/krish2843/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/3895-count-digit-appearances/) | Medium |
 ## Sorting
 |  |
@@ -219,6 +220,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/2390-removing-stars-from-a-string/) | Medium |
 | [3019-number-of-changing-keys](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/3019-number-of-changing-keys/) | Easy |
 | [3163-string-compression-iii](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/3163-string-compression-iii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/krish2843/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -287,6 +289,7 @@
 | [2169-count-operations-to-obtain-zero](https://github.com/krish2843/LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2390-removing-stars-from-a-string](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/2390-removing-stars-from-a-string/) | Medium |
 | [3701-compute-alternating-sum](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/3701-compute-alternating-sum/) | Easy |
+| [3894-traffic-signal-color](https://github.com/krish2843/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
