@@ -88,6 +88,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/0013-roman-to-integer/) | Easy |
+| [0050-powx-n](https://github.com/krish2843/LeetCode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/krish2843/LeetCode/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/krish2843/LeetCode/tree/main/C/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0231-power-of-two](https://github.com/krish2843/LeetCode/tree/master/0231-power-of-two) |
@@ -198,6 +199,7 @@
 | ------- |
 | [0010-regular-expression-matching](https://github.com/krish2843/LeetCode/tree/main/C/Hard/0010-regular-expression-matching/) | Hard |
 | [0025-reverse-nodes-in-k-group](https://github.com/krish2843/LeetCode/tree/main/C/Hard/0025-reverse-nodes-in-k-group/) | Hard |
+| [0050-powx-n](https://github.com/krish2843/LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/krish2843/LeetCode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/0326-power-of-three/) | Easy |
