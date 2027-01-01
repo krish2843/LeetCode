@@ -81,6 +81,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/krish2843/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/0240-search-a-2d-matrix-ii/) | Medium |
+| [0278-first-bad-version](https://github.com/krish2843/LeetCode/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/krish2843/LeetCode/tree/master/0441-arranging-coins) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/krish2843/LeetCode/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/0852-peak-index-in-a-mountain-array/) | Medium |
@@ -454,4 +455,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/krish2843/LeetCode/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/krish2843/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
