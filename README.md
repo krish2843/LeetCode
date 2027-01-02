@@ -226,6 +226,7 @@
 | [0520-detect-capital](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/0520-detect-capital/) | Easy |
 | [0709-to-lower-case](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/0709-to-lower-case/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/krish2843/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/1903-largest-odd-number-in-string/) | Easy |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/2264-largest-3-same-digit-number-in-string/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/krish2843/LeetCode/tree/main/Java/Medium/2390-removing-stars-from-a-string/) | Medium |
@@ -309,6 +310,7 @@
 | [0041-first-missing-positive](https://github.com/krish2843/LeetCode/tree/main/C/Hard/0041-first-missing-positive/) | Hard |
 | [0076-minimum-window-substring](https://github.com/krish2843/LeetCode/tree/main/C/Hard/0076-minimum-window-substring/) | Hard |
 | [0141-linked-list-cycle](https://github.com/krish2843/LeetCode/tree/master/0141-linked-list-cycle) |
+| [1796-second-largest-digit-in-a-string](https://github.com/krish2843/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3668-restore-finishing-order](https://github.com/krish2843/LeetCode/tree/main/Java/Easy/3668-restore-finishing-order/) | Easy |
 ## Linked List
 |  |
